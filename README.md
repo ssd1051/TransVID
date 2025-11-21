@@ -1,3 +1,3 @@
-# TransVID
+# Transient Video Interpolation for Dynamic Non-line-of-sight Imaging
 
-The code and dataset will be released as soon as possible.
+The dataset will be released as soon as possible.
